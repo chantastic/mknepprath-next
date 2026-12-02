@@ -320,7 +320,7 @@ export default function Podcasts(): React.ReactNode {
         <h3>React Podcast</h3>
         <ul>
           <li>
-            <A href="https://reactpodcast.simplecast.com/episodes/123">
+            <A href="https://chantastic.fm/episodes/123">
               123: Cassidy Williams on Dreams and Disasters in 2020
             </A>
           </li>
